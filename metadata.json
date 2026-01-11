@@ -1,0 +1,6 @@
+
+{
+  "name": "OmniHub: Life Manager",
+  "description": "A comprehensive personal productivity dashboard that integrates expense tracking, note-taking, and task management with an AI-powered smart assistant for natural language entries.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
